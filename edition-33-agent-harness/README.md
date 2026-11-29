@@ -40,4 +40,8 @@ python -m unittest discover -s tests -v
 
 **Important:** The simulated `FakeGateway` and `FakeEnterpriseService` are not security boundaries. In production, the business API or a trusted execution gateway must independently enforce the action's authorisation and terms. Server-side idempotency semantics require explicit API guarantees and tests.
 
-Technical references are included in the edition article and implementation brief.
+## Technical Documentation
+
+The accompanying implementation brief explains the agent harness architecture, engineering decisions, tool interfaces, execution controls and technical references.
+
+[Read the Edition 33 Technical Implementation Brief (PDF)](Edition33_Technical_Implementation_Brief.pdf)
